@@ -145,7 +145,7 @@ timeframe = st.sidebar.selectbox(
     format_func=lambda x: {"60": "1 ساعته", "15": "15 دقیقه", "240": "4 ساعته", "Day": "روزانه"}[x]
 )
 
-max_symbols = st.sidebar.number_input("تعداد نمادها برای اسکن:", min_value=10, max_value=500, value=50, step=10)
+max_symbols = st.sidebar.number_input("تعداد نمادها برای اسکن:", min_value=10, max_value=500, value=400, step=10)
 
 start_scan = st.sidebar.button("🚀 شروع اسکن بازار")
 
